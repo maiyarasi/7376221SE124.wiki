@@ -1,4 +1,4 @@
-Welcome to the 7376221SE124 wiki!
+
 ![image](https://github.com/maiyarasi/7376221SE124/assets/119028882/97ff11a2-3fc0-468e-b017-380290cdbcfa)
 
 
