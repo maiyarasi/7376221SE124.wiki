@@ -33,3 +33,7 @@ db.first_collection_7376221SE124.insertOne(
 
 ![image](https://github.com/maiyarasi/7376221SE124/assets/119028882/0486d1a4-f748-4611-973e-83ea919bbadb)
 
+![image](https://github.com/maiyarasi/7376221SE124/assets/119028882/9142ec93-c153-40fb-a8bb-f5129842621b)
+
+![image](https://github.com/maiyarasi/7376221SE124/assets/119028882/668869f1-0e3b-4cd1-8567-1ffe30772f9e)
+
