@@ -12,6 +12,8 @@ INSTALLED ANGULAR
 
 ![image](https://github.com/maiyarasi/7376221SE124/assets/119028882/4019196c-e31d-4025-bc3d-cb88a880f982)
 
+![image](https://github.com/maiyarasi/7376221SE124/assets/119028882/98cac84c-3ff5-44ea-a569-aa999cd29bd9)
+
 DOWNLOADED AND INSTALLED MONGODB
 ![image](https://github.com/maiyarasi/7376221SE124/assets/119028882/100e4345-0d5b-452e-8612-54ef4f56ad38)
 
@@ -31,9 +33,11 @@ db.first_collection_7376221SE124.insertOne(
 
 ![image](https://github.com/maiyarasi/7376221SE124/assets/119028882/0c826012-3c70-43d3-a017-ed5602180b7f)
 
-![image](https://github.com/maiyarasi/7376221SE124/assets/119028882/0486d1a4-f748-4611-973e-83ea919bbadb)
+![image](https://github.com/maiyarasi/7376221SE124/assets/119028882/9420753c-b340-48a3-b863-7f7a5584911e)
 
-![image](https://github.com/maiyarasi/7376221SE124/assets/119028882/9142ec93-c153-40fb-a8bb-f5129842621b)
+![image](https://github.com/maiyarasi/7376221SE124/assets/119028882/77ae9a10-6d53-494d-9014-f6d3b3252242)
 
-![image](https://github.com/maiyarasi/7376221SE124/assets/119028882/668869f1-0e3b-4cd1-8567-1ffe30772f9e)
+![image](https://github.com/maiyarasi/7376221SE124/assets/119028882/5ded6731-f201-492d-993f-928ead275096)
+
+![image](https://github.com/maiyarasi/7376221SE124/assets/119028882/03e38c99-0507-41ca-944d-36495ef72ab4)
 
